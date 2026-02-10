@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Professional Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="logo">
+
+    <span class="logo-text">Admin</span>
+
+  </div>
+
+
+
+  <nav class="menu">
+
+    <a class="active">📊 <span>Dashboard</span></a>
+
+    <a>👤 <span>Users</span></a>
+
+    <a>📦 <span>Orders</span></a>
+
+    <a>🛒 <span>Products</span></a>
+
+    <a>⚙️ <span>Settings</span></a>
+
+  </nav>
+
+</aside>
+
+
+
+<!-- MAIN -->
+
+<div class="main">
+
+
+
+  <!-- TOPBAR -->
+
+    <header class="topbar">
+
+    <div class="left">
+
+      <button class="icon-btn" onclick="toggleSidebar()">☰</button>
+
+      <input type="text" placeholder="Search..." onkeyup="filterTable(this.value)" />
+
+    </div>
+
+
+
+    <div class="right">
+        <div class="notifications">
+            🔔 <span class="badge">3</span>
+        </div>
+    <button class="icon-btn" onclick="toggleTheme()">🌓</button>
+
+    <div class="profile">
+
+        <div class="avatar"></div>
+
+        <span>Achita</span>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- KPI -->
+
+  <section class="kpis">
+
+    <div class="card"><h4>Revenue</h4><p>$<span id="rev"></span></p></div>
+
+    <div class="card"><h4>Orders</h4><p><span id="orders"></span></p></div>
+
+    <div class="card"><h4>Users</h4><p><span id="users"></span></p></div>
+
+    <div class="card"><h4>Conversion</h4><p><span id="conv"></span>%</p></div>
+
+  </section>
+
+
+
+  <!-- CHARTS -->
+
+  <section class="charts">
+
+    <div class="chart-card">
+
+      <h4>Sales Overview</h4>
+
+      <canvas id="barChart" height="160"></canvas>
+
+    </div>
+
+
+
+    <div class="chart-card">
+
+      <h4>Order Distribution</h4>
+
+      <canvas id="pieChart" height="160"></canvas>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- TABLE -->
+
+  <section class="table-card">
+
+    <h4>Recent Orders</h4>
+
+    <table id="dataTable">
+
+      <thead>
+
+        <tr>
+
+          <th>Product</th>
+
+          <th>User</th>
+
+          <th onclick="sortTable()">Amount ⬍</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr><td>Phone</td><td>Alice</td><td>500</td></tr>
+
+        <tr><td>Laptop</td><td>Bob</td><td>1200</td></tr>
+
+        <tr><td>Tablet</td><td>Chris</td><td>300</td></tr>
+
+        <tr><td>Watch</td><td>Dana</td><td>200</td></tr>
+
+        <tr><td>Headphones</td><td>Eve</td><td>150</td></tr>
+
+        <tr><td>Camera</td><td>Frank</td><td>800</td></tr>
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+
+
+  <!-- ACTIVITY -->
+
+  <section class="activity">
+
+    <h4>Recent Activity</h4>
+
+    <ul>
+
+      <li>✔ Alice placed a new order</li>
+
+      <li>✔ New product added</li>
+
+      <li>✔ Order shipped</li>
+
+      <li>✔ Payment received</li>
+
+      <li>✔ Bob signed up</li>
+
+    </ul>
+
+  </section>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
